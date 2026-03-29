@@ -1,0 +1,21 @@
+[project]
+name = "aidocumentqaragbased"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.5",
+    "langchain>=1.2.13",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.22",
+    "langchain-google-genai>=4.2.1",
+    "langchain-groq>=1.1.2",
+    "langchain-openai>=1.1.12",
+    "langchain-text-splitters>=1.1.1",
+    "langgraph>=1.1.3",
+    "pypdf>=6.9.2",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.3.0",
+    "streamlit>=1.55.0",
+]

@@ -1,0 +1,13 @@
+langgraph
+langchain
+langchain-community
+langchain-text-splitters
+langchain_google_genai
+langchain_core
+langchain_groq
+langchain_openai
+chromadb
+pypdf
+streamlit
+python-dotenv
+sentence-transformers
